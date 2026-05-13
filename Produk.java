@@ -9,4 +9,11 @@ public abstract class Produk {
         this.harga = harga;
         this.stok = stok;
     }
+      public void setStok(int jmlhBeli) {
+        stok = stok - jmlhBeli;
+    }
+
+    public int getStok() {
+        return stok;
+    }
 }
