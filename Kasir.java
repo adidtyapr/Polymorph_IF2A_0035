@@ -14,4 +14,13 @@ public class Kasir {
 
         if (p.getStok() < jmlhBeli) {
             System.out.println("Out of stok");
+        } else {
+            double hargaAkhir = p.hitungHargaAkhir(jmlhBeli);
+            System.out.println("Harga Akhir = " + hargaAkhir);
+            p.setStok(p.getStok() - jmlhBeli);
+        }
+
+        System.out.println("Stok terbaru= " + p.getStok());
+            
+        }
 }
